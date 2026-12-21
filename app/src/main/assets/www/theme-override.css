@@ -1,0 +1,88 @@
+/* JAIDI MUSIC v12.0 — Color-Only Theme Tokens
+ * Default Dark Navy & Cyan theme is 100% locked and active by default.
+ * Switching themes ONLY alters color variables without changing any layout, spacing, size, icon, or gesture.
+ */
+
+:root,
+html[data-theme="default"] {
+  --jm-bg: #0B1026;
+  --jm-bg-elevated: #0E1531;
+  --jm-surface: #121A35;
+  --jm-surface-hover: #182347;
+  --jm-surface-nav: rgba(11, 16, 38, 0.94);
+  --jm-mini-bg: rgba(18, 26, 53, 0.95);
+  --jm-input-bg: #121A35;
+  --jm-border: rgba(220, 230, 255, 0.09);
+  --jm-border-strong: rgba(0, 210, 255, 0.34);
+  --jm-text: #FFFFFF;
+  --jm-text-secondary: #C2C9E0;
+  --jm-text-muted: #8892B0;
+  --jm-accent: #00D2FF;
+  --jm-accent-2: #00A8FF;
+  --jm-accent-soft: rgba(0, 210, 255, 0.14);
+  --jm-accent-ink: #04101E;
+  --jm-seek-played: #00E5FF;
+  --jm-seek-played-alt: #FFFFFF;
+  --jm-seek-unplayed: rgba(220, 230, 255, 0.24);
+  --jm-disc-ring: rgba(0, 210, 255, 0.3);
+  --jm-modal-backdrop: rgba(4, 7, 18, 0.78);
+  --jm-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+  color-scheme: dark;
+}
+
+html.is-native-apk[data-theme="default"] {
+  --jm-surface-nav: #0B1026;
+  --jm-mini-bg: #121A35;
+}
+
+html[data-theme="extra-black"] {
+  --jm-bg: #000000;
+  --jm-bg-elevated: #050505;
+  --jm-surface: #111111;
+  --jm-surface-hover: #1C1C1C;
+  --jm-surface-nav: #000000;
+  --jm-mini-bg: #000000;
+  --jm-input-bg: #111111;
+  --jm-border: rgba(255, 255, 255, 0.11);
+  --jm-border-strong: rgba(0, 229, 255, 0.4);
+  --jm-text: #FFFFFF;
+  --jm-text-secondary: #D8DCE6;
+  --jm-text-muted: #98A0B3;
+  --jm-accent: #00E5FF;
+  --jm-accent-2: #00B8D4;
+  --jm-accent-soft: rgba(0, 229, 255, 0.16);
+  --jm-accent-ink: #000000;
+  --jm-seek-played: #00E5FF;
+  --jm-seek-played-alt: #FFFFFF;
+  --jm-seek-unplayed: #2A2A2A;
+  --jm-disc-ring: rgba(0, 229, 255, 0.34);
+  --jm-modal-backdrop: rgba(0, 0, 0, 0.88);
+  --jm-shadow: 0 14px 36px rgba(0, 0, 0, 0.85);
+  color-scheme: dark;
+}
+
+html[data-theme="white"] {
+  --jm-bg: #FFFFFF;
+  --jm-bg-elevated: #F8FAFC;
+  --jm-surface: #F2F4F8;
+  --jm-surface-hover: #E7EBF2;
+  --jm-surface-nav: #F2F4F8;
+  --jm-mini-bg: #F2F4F8;
+  --jm-input-bg: #F2F4F8;
+  --jm-border: rgba(17, 24, 39, 0.10);
+  --jm-border-strong: rgba(2, 132, 199, 0.38);
+  --jm-text: #111827;
+  --jm-text-secondary: #374151;
+  --jm-text-muted: #64748B;
+  --jm-accent: #0284C7;
+  --jm-accent-2: #0369A1;
+  --jm-accent-soft: rgba(2, 132, 199, 0.12);
+  --jm-accent-ink: #FFFFFF;
+  --jm-seek-played: #0284C7;
+  --jm-seek-played-alt: #0F172A;
+  --jm-seek-unplayed: #CBD5E1;
+  --jm-disc-ring: rgba(2, 132, 199, 0.25);
+  --jm-modal-backdrop: rgba(15, 23, 42, 0.45);
+  --jm-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  color-scheme: light;
+}

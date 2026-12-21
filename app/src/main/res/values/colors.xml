@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jaidi_navy_bg">#0B1026</color>
+    <color name="jaidi_navy_surface">#121A35</color>
+    <color name="jaidi_cyan">#00D2FF</color>
+    <color name="jaidi_extra_black">#000000</color>
+    <color name="jaidi_white">#FFFFFF</color>
+    <color name="ic_launcher_background">#0B1026</color>
+</resources>

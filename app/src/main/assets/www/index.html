@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="default">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>JAIDI MUSIC</title>
+    <meta name="description" content="Offline Android & Web Music Player v12.0 by ABU TALHA JAIDI OS with Default, Extra Black, and White themes plus realistic Welding Arc spark seekbar." />
+    <meta property="og:title" content="JAIDI MUSIC" />
+    <meta property="og:description" content="Offline Android & Web Music Player v12.0 by ABU TALHA JAIDI OS with 3 color themes, Welding Arc seekbar, and Android ZIP export." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0B1026" id="jm-meta-theme-color" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./theme-override.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('jaidi_app_theme') || 'default';
+          if (t !== 'default' && t !== 'extra-black' && t !== 'white') t = 'default';
+          document.documentElement.setAttribute('data-theme', t);
+          var meta = document.getElementById('jm-meta-theme-color');
+          if (meta) {
+            meta.setAttribute(
+              'content',
+              t === 'extra-black' ? '#000000' : t === 'white' ? '#FFFFFF' : '#0B1026'
+            );
+          }
+          if (window.JaidiNative && typeof window.JaidiNative.isNativeApp === 'function' && window.JaidiNative.isNativeApp()) {
+            document.documentElement.classList.add('is-native-apk');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-aZx3KcwS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Di7-i35p.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./welding-arc.js" defer></script>
+  </body>
+</html>

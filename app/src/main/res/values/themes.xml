@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JaidiMusic" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/jaidi_cyan</item>
+        <item name="colorPrimaryVariant">@color/jaidi_navy_surface</item>
+        <item name="colorOnPrimary">@color/jaidi_navy_bg</item>
+        <item name="android:windowBackground">@color/jaidi_navy_bg</item>
+        <item name="android:statusBarColor">@color/jaidi_navy_bg</item>
+        <item name="android:navigationBarColor">@color/jaidi_navy_bg</item>
+    </style>
+</resources>
